@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Autoscopic hallucinations elicited by stimulation of periventricular nodular heterotopia (SEEG, 1 patient)",
-  "description": "Stereo-EEG recordings from a single patient with drug-resistant epilepsy and a right posterior temporal periventricular nodular heterotopia (PVNH). High-frequency (43 Hz) electrical stimulation of the PVNH elicited autoscopic hallucinations, and single-pulse electrical stimulation was used to map effective connectivity. The dataset supports multi-modal connectivity analysis (effective, functional and structural) of the network underlying bodily self-consciousness disturbances, and includes a defaced T1 MRI and contact coordinates.",
-  "methods_description": "SEEG was recorded at 4096 Hz with a 128-channel XLTek Quantum system using Dixi Medical depth electrodes. Bipolar stimulation was delivered with a clinical stimulator (Guideline 4000LP+, FHC). High-frequency stimulation used 43.3 Hz biphasic alternating-polarity 1 ms pulses for 5 s at 0.25-3 mA. Single-pulse stimulation used 20 pulses per trial with a 15 s inter-stimulus interval and 3 ms pulses. Data were converted from AnyWave ADES to BrainVision format without signal modification.",
+  "description": "Stereo-EEG recordings from one drug-resistant epilepsy patient with a right posterior temporal periventricular nodular heterotopia (PVNH). 43 Hz high-frequency electrical stimulation of the PVNH elicited autoscopic hallucinations, and single-pulse electrical stimulation was used to map effective connectivity. The dataset supports multi-modal connectivity analysis (effective, functional and structural) of the network underlying bodily self-consciousness disturbances.",
+  "methods_description": "SEEG was recorded at 4096 Hz with 148 channels per recording (128 SEEG channels) on an XLTek Quantum system, using depth electrodes. Bipolar stimulation of contacts D08-D09 used a programmable clinical stimulator. High-frequency stimulation was 43 Hz, with alternating polarity biphasic pulses. Single-pulse stimulation used 20 pulses per trial. The dataset includes a defaced T1 MRI and contact coordinates, and the data were converted to iEEG-BIDS without signal modification.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,7 +54,7 @@
   },
   "keywords": [
     {
-      "term": "SEEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "intracranial EEG"
@@ -63,10 +63,10 @@
       "term": "periventricular nodular heterotopia"
     },
     {
-      "term": "electrical stimulation"
+      "term": "autoscopic hallucination"
     },
     {
-      "term": "autoscopic hallucination"
+      "term": "single-pulse electrical stimulation"
     },
     {
       "term": "effective connectivity"
@@ -141,6 +141,7 @@
     ".eeg",
     ".flt",
     ".gz",
+    ".html",
     ".json",
     ".levels",
     ".mat",
@@ -157,5 +158,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "79b1839330a8f3ec23621a1d0fcc6ead52bc6f3b3be261a79766a7a858faee1a"
+  "source_hash": "d9f5a9fd09d72377175e1c8b8336943b9e9f9e4e0ff04ddf55b5199b573c3e3f"
 }
