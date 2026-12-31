@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Autoscopic hallucinations elicited by stimulation of periventricular nodular heterotopia (SEEG, 1 patient)",
-  "description": "Stereo-EEG recordings from one drug-resistant epilepsy patient with a right posterior temporal periventricular nodular heterotopia (PVNH). 43 Hz high-frequency electrical stimulation of the PVNH elicited autoscopic hallucinations, and single-pulse electrical stimulation was used to map effective connectivity. The dataset supports multi-modal connectivity analysis (effective, functional and structural) of the network underlying bodily self-consciousness disturbances.",
-  "methods_description": "SEEG was recorded at 4096 Hz with 148 channels per recording (128 SEEG channels) on an XLTek Quantum system, using depth electrodes. Bipolar stimulation of contacts D08-D09 used a programmable clinical stimulator. High-frequency stimulation was 43 Hz, with alternating polarity biphasic pulses. Single-pulse stimulation used 20 pulses per trial. The dataset includes a defaced T1 MRI and contact coordinates, and the data were converted to iEEG-BIDS without signal modification.",
+  "description": "Stereo-EEG recordings from one drug-resistant epilepsy patient with a right posterior temporal periventricular nodular heterotopia (PVNH). High-frequency (43 Hz) electrical stimulation of the PVNH elicited autoscopic hallucinations, and single-pulse electrical stimulation was used to map effective connectivity. The release includes iEEG-BIDS recordings, contact coordinates, a defaced T1 image and the authors' connectivity analysis files, supporting multi-modal network analysis of bodily self-consciousness.",
+  "methods_description": "SEEG was recorded at 4096 Hz with a 128-channel XLTek Quantum system from depth electrodes (Dixi Medical). Bipolar stimulation used a Guideline 4000LP+ stimulator. High-frequency stimulation was 43.3 Hz, biphasic alternating-polarity 1 ms pulses for 5 s at 0.25-3 mA. Single-pulse stimulation used 20 pulses per trial with a 15 s inter-stimulus interval and 3 ms pulse duration. A defaced T1 MRI and FreeSurfer-based contact coordinates are provided.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,18 +63,19 @@
       "term": "periventricular nodular heterotopia"
     },
     {
-      "term": "autoscopic hallucination"
+      "term": "electrical stimulation"
     },
     {
-      "term": "single-pulse electrical stimulation"
+      "term": "autoscopic hallucination"
     },
     {
       "term": "effective connectivity"
     },
     {
-      "term": "Drug Resistant Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069279"
+      "term": "drug-resistant epilepsy"
+    },
+    {
+      "term": "single-pulse electrical stimulation"
     }
   ],
   "related_identifiers": [
@@ -117,6 +118,10 @@
       "funder_name": "COFUND-FLAGERA II-CAUSALTOMICS"
     },
     {
+      "funder_name": "EU COFUND-FLAGERA II",
+      "award_title": "SCALES"
+    },
+    {
       "funder_name": "UEFISCDI",
       "award_number": "PN-III-P4-ID-PCE-2020-0935"
     },
@@ -155,8 +160,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".xlsx",
-    ".yml"
+    ".xlsx"
   ],
-  "source_hash": "d9f5a9fd09d72377175e1c8b8336943b9e9f9e4e0ff04ddf55b5199b573c3e3f"
+  "source_hash": "5f1330098055b6685ee4d5d8020aa6582cd838c5cea4d86944ca01c1714e1032"
 }
